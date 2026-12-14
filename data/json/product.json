@@ -1,0 +1,980 @@
+{
+  "workshop_name": "Bengkel Maju Jaya Motor",
+  "last_updated": "2026-12-14",
+  "products": [
+    {
+      "product_code": "PRD-001",
+      "product_name": "Oli Mesin Yamalube Super Matic 10W-40 1L",
+      "category": "Pelumas & Oli",
+      "brand": "Yamalube",
+      "unit": "botol",
+      "qty": 48,
+      "cost_price": 48000,
+      "last_selling_price": 62000,
+      "selling_price": 65000,
+      "location": "Kontainer No. 23",
+      "description": "Oli mesin sintetis khusus motor matic 4-tak kapasitas 1 liter, menjaga suhu mesin tetap stabil di kemacetan.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-002",
+      "product_name": "Oli Mesin AHM Oil MPX2 10W-30 0.8L",
+      "category": "Pelumas & Oli",
+      "brand": "AHM Oil",
+      "unit": "botol",
+      "qty": 60,
+      "cost_price": 42000,
+      "last_selling_price": 55000,
+      "selling_price": 58000,
+      "location": "Kontainer No. 23",
+      "description": "Oli resmi motor matic Honda seperti Beat, Vario, dan Scoopy untuk perlindungan maksimal terhadap gesekan.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-003",
+      "product_name": "Oli Gardan Yamalube Gear Motor Oil 140ml",
+      "category": "Pelumas & Oli",
+      "brand": "Yamalube",
+      "unit": "tube",
+      "qty": 35,
+      "cost_price": 13000,
+      "last_selling_price": 20000,
+      "selling_price": 22000,
+      "location": "Kontainer No. 23",
+      "description": "Oli transmisi otomatis untuk melumasi gigi rasio CVT motor matic agar tidak berisik.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-004",
+      "product_name": "Oli Mesin Shell Helix HX7 10W-40 4L",
+      "category": "Pelumas & Oli",
+      "brand": "Shell",
+      "unit": "galon",
+      "qty": 14,
+      "cost_price": 285000,
+      "last_selling_price": 350000,
+      "selling_price": 365000,
+      "location": "Kontainer No. 01",
+      "description": "Oli semi-sintetis untuk mesin mobil bensin dan diesel ringan, membersihkan kerak lumpur mesin.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-005",
+      "product_name": "Kampas Rem Depan Honda Beat / Vario (Disc Pad)",
+      "category": "Sistem Pengereman",
+      "brand": "AHM",
+      "unit": "set",
+      "qty": 26,
+      "cost_price": 38000,
+      "last_selling_price": 55000,
+      "selling_price": 58000,
+      "location": "Kontainer No. 12",
+      "description": "Kampas rem cakram depan original untuk motor matic Honda Beat, Vario 125/150, dan Spacy.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-006",
+      "product_name": "Kampas Rem Belakang Tromol Yamaha NMAX / Mio",
+      "category": "Sistem Pengereman",
+      "brand": "Yamaha Genuine Parts",
+      "unit": "set",
+      "qty": 19,
+      "cost_price": 44000,
+      "last_selling_price": 65000,
+      "selling_price": 68000,
+      "location": "Kontainer No. 12",
+      "description": "Kampas rem belakang tipe tromol yang pakem dan tahan panas, tidak cepat mengikis tromol.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-007",
+      "product_name": "Minyak Rem Prestone DOT 4 300ml",
+      "category": "Sistem Pengereman",
+      "brand": "Prestone",
+      "unit": "botol",
+      "qty": 22,
+      "cost_price": 32000,
+      "last_selling_price": 45000,
+      "selling_price": 48000,
+      "location": "Kontainer No. 12",
+      "description": "Cairan rem hidrolik spesifikasi DOT 4 dengan titik didih tinggi untuk pengereman berat.",
+      "is_universal": true,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-008",
+      "product_name": "Busi NGK Iridium IX CR8EIX",
+      "category": "Pengapian",
+      "brand": "NGK",
+      "unit": "pcs",
+      "qty": 30,
+      "cost_price": 88000,
+      "last_selling_price": 115000,
+      "selling_price": 120000,
+      "location": "Kontainer No. 08",
+      "description": "Busi performa tinggi berujung iridium untuk pembakaran lebih sempurna dan akselerasi responsif.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-009",
+      "product_name": "Busi Denso U22FSR-U Standar",
+      "category": "Pengapian",
+      "brand": "Denso",
+      "unit": "pcs",
+      "qty": 75,
+      "cost_price": 14000,
+      "last_selling_price": 22000,
+      "selling_price": 25000,
+      "location": "Kontainer No. 08",
+      "description": "Busi standar harian untuk berbagai jenis motor bebek dan matic karburator maupun injeksi.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-010",
+      "product_name": "Aki Kering GS Astra GTZ5S 12V 3.5Ah",
+      "category": "Kelistrikan & Aki",
+      "brand": "GS Astra",
+      "unit": "unit",
+      "qty": 11,
+      "cost_price": 215000,
+      "last_selling_price": 270000,
+      "selling_price": 280000,
+      "location": "Kontainer No. 04",
+      "description": "Aki kering bebas perawatan (MF) untuk motor Beat, Mio J, Supra X 125, dan Vixion.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-011",
+      "product_name": "Aki Mobil GS Astra Hybrid NS60 12V 45Ah",
+      "category": "Kelistrikan & Aki",
+      "brand": "GS Astra",
+      "unit": "unit",
+      "qty": 6,
+      "cost_price": 760000,
+      "last_selling_price": 920000,
+      "selling_price": 950000,
+      "location": "Kontainer No. 04",
+      "description": "Aki hybrid daya starter kuat untuk mobil MPV dan sedan seperti Avanza, Xenia, dan Yaris.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-012",
+      "product_name": "Lampu Depan LED Osram T19 Cool White",
+      "category": "Kelistrikan & Aki",
+      "brand": "Osram",
+      "unit": "pcs",
+      "qty": 28,
+      "cost_price": 46000,
+      "last_selling_price": 68000,
+      "selling_price": 70000,
+      "location": "Kontainer No. 08",
+      "description": "Bohlam LED hemat daya dengan cahaya putih terang 6000K untuk motor arus AC maupun DC.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-013",
+      "product_name": "Van Belt + Roller Set Gates Honda Vario 150",
+      "category": "Transmisi & CVT",
+      "brand": "Gates",
+      "unit": "paket",
+      "qty": 9,
+      "cost_price": 165000,
+      "last_selling_price": 225000,
+      "selling_price": 235000,
+      "location": "Kontainer No. 15",
+      "description": "Paket sabuk CVT dan roller 15 gram tahan panas serta anti-getar untuk motor Vario 150 eSP.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-014",
+      "product_name": "Rantai & Gir Set SSS 428HSB Yamaha R15 / Vixion",
+      "category": "Transmisi & CVT",
+      "brand": "SSS",
+      "unit": "set",
+      "qty": 7,
+      "cost_price": 240000,
+      "last_selling_price": 310000,
+      "selling_price": 325000,
+      "location": "Kontainer No. 15",
+      "description": "Gir depan belakang baja dan rantai heavy duty warna emas yang awet untuk pemakaian jarak jauh.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-015",
+      "product_name": "Filter Udara Honda Vario 125 / 150 K59",
+      "category": "Filter & Asupan Udara",
+      "brand": "AHM",
+      "unit": "pcs",
+      "qty": 24,
+      "cost_price": 43000,
+      "last_selling_price": 60000,
+      "selling_price": 63000,
+      "location": "Kontainer No. 19",
+      "description": "Saringan udara tipe viscous element untuk menyaring debu halus sebelum masuk ke ruang bakar.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-016",
+      "product_name": "Filter Oli Mobil Denso DXE-1001 Avanza / Rush",
+      "category": "Filter & Asupan Udara",
+      "brand": "Denso",
+      "unit": "pcs",
+      "qty": 32,
+      "cost_price": 29000,
+      "last_selling_price": 45000,
+      "selling_price": 45000,
+      "location": "Kontainer No. 19",
+      "description": "Saringan oli mesin mobil dengan katup anti-balik untuk menjaga tekanan oli tetap optimal.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-017",
+      "product_name": "Ban Luar Tubeless FDR Flemino 90/90-14",
+      "category": "Ban & Kaki-Kaki",
+      "brand": "FDR",
+      "unit": "pcs",
+      "qty": 12,
+      "cost_price": 205000,
+      "last_selling_price": 265000,
+      "selling_price": 275000,
+      "location": "Rak Ban No. 02",
+      "description": "Ban tubeless belakang motor matic dengan kompon medium yang stabil di jalan basah maupun kering.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-018",
+      "product_name": "Ban Luar Tubeless Michelin Pilot Street 2 110/70-17",
+      "category": "Ban & Kaki-Kaki",
+      "brand": "Michelin",
+      "unit": "pcs",
+      "qty": 5,
+      "cost_price": 475000,
+      "last_selling_price": 590000,
+      "selling_price": 610000,
+      "location": "Rak Ban No. 03",
+      "description": "Ban sport harian ring 17 dengan daya cengkeram tinggi dan alur pembuangan air yang baik.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-019",
+      "product_name": "Cairan Tubeless Anti Bocor IML 350ml",
+      "category": "Ban & Kaki-Kaki",
+      "brand": "IML",
+      "unit": "botol",
+      "qty": 40,
+      "cost_price": 18000,
+      "last_selling_price": 30000,
+      "selling_price": 32000,
+      "location": "Kontainer No. 23",
+      "description": "Cairan penambal otomatis untuk ban tubeless yang mencegah kebocoran akibat tertusuk paku.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-020",
+      "product_name": "Air Radiator Coolant Top 1 Power Coolant Hijau 1L",
+      "category": "Sistem Pendingin",
+      "brand": "Top 1",
+      "unit": "botol",
+      "qty": 18,
+      "cost_price": 34000,
+      "last_selling_price": 50000,
+      "selling_price": 52000,
+      "location": "Kontainer No. 07",
+      "description": "Cairan pendingin radiator siap pakai dengan pelindung anti-karat untuk menjaga suhu mesin.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-021",
+      "product_name": "Pembersih Injektor & Karburator STP 500ml",
+      "category": "Perawatan & Kimia",
+      "brand": "STP",
+      "unit": "kaleng",
+      "qty": 16,
+      "cost_price": 39000,
+      "last_selling_price": 55000,
+      "selling_price": 58000,
+      "location": "Kontainer No. 07",
+      "description": "Cairan semprot pembersih kerak karbon pada throttle body, injektor, dan ruang karburator.",
+      "is_universal": true,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-022",
+      "product_name": "Shockbreaker Belakang KYB Zeto 330mm NMAX / PCX",
+      "category": "Ban & Kaki-Kaki",
+      "brand": "Kayaba (KYB)",
+      "unit": "pasang",
+      "qty": 4,
+      "cost_price": 690000,
+      "last_selling_price": 850000,
+      "selling_price": 875000,
+      "location": "Kontainer No. 16",
+      "description": "Peredam kejut belakang dengan setelan preload untuk kenyamanan berkendara tunggal maupun berboncengan.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-023",
+      "product_name": "Bearing Roda Depan SKF 6201-2RSH",
+      "category": "Ban & Kaki-Kaki",
+      "brand": "SKF",
+      "unit": "pcs",
+      "qty": 34,
+      "cost_price": 21000,
+      "last_selling_price": 35000,
+      "selling_price": 35000,
+      "location": "Kontainer No. 11",
+      "description": "Laher roda tertutup karet ganda tahan debu dan air untuk putaran roda yang halus.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-024",
+      "product_name": "Kabel Gas & Selongsong Honda Beat FI",
+      "category": "Kabel & Kontrol",
+      "brand": "AHM",
+      "unit": "pcs",
+      "qty": 15,
+      "cost_price": 36000,
+      "last_selling_price": 52000,
+      "selling_price": 55000,
+      "location": "Kontainer No. 09",
+      "description": "Kabel tarikan gas original lentur dan presisi agar respons bukaan throttle tidak seret.",
+      "is_universal": false,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-025",
+      "product_name": "Filter Oli BMW Mann-Filter HU 925/4 X",
+      "category": "Filter & Asupan Udara",
+      "brand": "Mann-Filter",
+      "unit": "pcs",
+      "qty": 18,
+      "cost_price": 95000,
+      "last_selling_price": 130000,
+      "selling_price": 135000,
+      "location": "Kontainer No. 19",
+      "description": "Filter oli model cartridge lengkap dengan O-ring seal untuk mesin BMW 6-silinder M52 dan M54.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E36",
+          "model": "320i",
+          "engine_codes": ["M52B20"],
+          "year_from": 1995,
+          "year_to": 1998,
+          "notes": "Khusus mesin M52 (housing filter tutup plastik)"
+        },
+        {
+          "generation": "E36",
+          "model": "323i",
+          "engine_codes": ["M52B25"],
+          "year_from": 1995,
+          "year_to": 1998,
+          "notes": "Khusus mesin M52 (housing filter tutup plastik)"
+        },
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": null,
+          "year_to": null,
+          "notes": "Semua tahun produksi E46 320i"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2000,
+          "year_to": 2005,
+          "notes": "Semua varian E46 325i"
+        },
+        {
+          "generation": "E39",
+          "model": "520i",
+          "engine_codes": ["M52B20", "M52TUB20", "M54B22"],
+          "year_from": 1996,
+          "year_to": 2003,
+          "notes": "Khusus housing filter oli tutup plastik"
+        },
+        {
+          "generation": "E39",
+          "model": "528i",
+          "engine_codes": ["M52B28", "M52TUB28"],
+          "year_from": 1996,
+          "year_to": 2000,
+          "notes": "Khusus housing filter oli tutup plastik"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-026",
+      "product_name": "Filter Oli BMW Mahle OX 153/7 D",
+      "category": "Filter & Asupan Udara",
+      "brand": "Mahle",
+      "unit": "pcs",
+      "qty": 20,
+      "cost_price": 88000,
+      "last_selling_price": 120000,
+      "selling_price": 125000,
+      "location": "Kontainer No. 19",
+      "description": "Filter oli cartridge OEM kualitas Jerman untuk mesin BMW 4-silinder N42 dan N46.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E46",
+          "model": "318i",
+          "engine_codes": ["N42B20", "N46B20"],
+          "year_from": 2001,
+          "year_to": 2005,
+          "notes": "E46 facelift 4-silinder mesin N42/N46"
+        },
+        {
+          "generation": "E90",
+          "model": "320i",
+          "engine_codes": ["N46B20"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Semua tahun produksi E90 320i mesin N46"
+        },
+        {
+          "generation": "E60",
+          "model": "520i",
+          "engine_codes": ["N46B20"],
+          "year_from": 2007,
+          "year_to": 2010,
+          "notes": "E60 LCI 520i 4-silinder mesin N46"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-027",
+      "product_name": "Filter Oli BMW Mann-Filter HU 816 X",
+      "category": "Filter & Asupan Udara",
+      "brand": "Mann-Filter",
+      "unit": "pcs",
+      "qty": 14,
+      "cost_price": 110000,
+      "last_selling_price": 145000,
+      "selling_price": 155000,
+      "location": "Kontainer No. 19",
+      "description": "Filter oli cartridge untuk mesin BMW generasi N52, N54, dan N55 lengkap dengan seal karet.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E90",
+          "model": "325i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Mesin 6-silinder N52"
+        },
+        {
+          "generation": "E60",
+          "model": "523i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2005,
+          "year_to": 2010,
+          "notes": "Mesin 6-silinder N52"
+        },
+        {
+          "generation": "E60",
+          "model": "530i",
+          "engine_codes": ["N52B30"],
+          "year_from": 2005,
+          "year_to": 2010,
+          "notes": "Mesin 6-silinder N52"
+        },
+        {
+          "generation": "F10",
+          "model": "523i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2010,
+          "year_to": 2011,
+          "notes": "F10 pre-LCI mesin N52 6-silinder"
+        },
+        {
+          "generation": "F30",
+          "model": "335i",
+          "engine_codes": ["N55B30"],
+          "year_from": 2012,
+          "year_to": 2015,
+          "notes": "Mesin 6-silinder turbo N55"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-028",
+      "product_name": "Oli Mesin BMW TwinPower Turbo LL-01 5W-30 1L",
+      "category": "Pelumas & Oli",
+      "brand": "BMW Genuine",
+      "unit": "botol",
+      "qty": 36,
+      "cost_price": 165000,
+      "last_selling_price": 210000,
+      "selling_price": 220000,
+      "location": "Kontainer No. 01",
+      "description": "Oli mesin full synthetic standar BMW Longlife-01 (LL-01) 5W-30 untuk perlindungan mesin bensin BMW.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E46",
+          "model": "318i",
+          "engine_codes": ["N42B20", "N46B20"],
+          "year_from": 2001,
+          "year_to": 2005,
+          "notes": "Kapasitas penggantian oli 4.25 liter"
+        },
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": null,
+          "year_to": null,
+          "notes": "Kapasitas penggantian oli 6.5 liter"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2000,
+          "year_to": 2005,
+          "notes": "Kapasitas penggantian oli 6.5 liter"
+        },
+        {
+          "generation": "E90",
+          "model": "320i",
+          "engine_codes": ["N46B20"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Kapasitas penggantian oli 4.25 liter"
+        },
+        {
+          "generation": "E90",
+          "model": "325i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Kapasitas penggantian oli 6.5 liter"
+        },
+        {
+          "generation": "F30",
+          "model": "320i",
+          "engine_codes": ["N20B20"],
+          "year_from": 2012,
+          "year_to": 2015,
+          "notes": "Mesin turbo N20, spesifikasi BMW LL-01"
+        },
+        {
+          "generation": "F30",
+          "model": "328i",
+          "engine_codes": ["N20B20"],
+          "year_from": 2012,
+          "year_to": 2015,
+          "notes": "Mesin turbo N20, spesifikasi BMW LL-01"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-029",
+      "product_name": "Kampas Rem Depan BMW Textar 2148701",
+      "category": "Sistem Pengereman",
+      "brand": "Textar",
+      "unit": "set",
+      "qty": 8,
+      "cost_price": 490000,
+      "last_selling_price": 620000,
+      "selling_price": 650000,
+      "location": "Kontainer No. 12",
+      "description": "Kampas rem cakram depan kualitas OEM tanpa bunyi decit dengan daya pengereman stabil.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E36",
+          "model": "318i",
+          "engine_codes": ["M40B18", "M43B18"],
+          "year_from": 1991,
+          "year_to": 1998,
+          "notes": "Rem cakram depan standar E36"
+        },
+        {
+          "generation": "E36",
+          "model": "320i",
+          "engine_codes": ["M50B20", "M52B20"],
+          "year_from": 1991,
+          "year_to": 1998,
+          "notes": "Rem cakram depan E36 6-silinder"
+        },
+        {
+          "generation": "E46",
+          "model": "318i",
+          "engine_codes": ["M43TUB19", "N42B20", "N46B20"],
+          "year_from": 1998,
+          "year_to": 2005,
+          "notes": "Semua varian E46 318i"
+        },
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": null,
+          "year_to": null,
+          "notes": "Semua tahun produksi E46 320i"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2000,
+          "year_to": 2005,
+          "notes": "Untuk E46 325i tipe cakram standar"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-030",
+      "product_name": "Kampas Rem Depan BMW ATE 13.0460-7216.2",
+      "category": "Sistem Pengereman",
+      "brand": "ATE",
+      "unit": "set",
+      "qty": 6,
+      "cost_price": 680000,
+      "last_selling_price": 850000,
+      "selling_price": 880000,
+      "location": "Kontainer No. 12",
+      "description": "Kampas rem depan OEM ATE tahan panas dengan performa pengereman presisi untuk BMW seri 3 E90.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E90",
+          "model": "320i",
+          "engine_codes": ["N46B20"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Semua tahun produksi E90 320i"
+        },
+        {
+          "generation": "E90",
+          "model": "325i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Untuk E90 325i diameter rotor 300mm"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-031",
+      "product_name": "Busi BMW NGK Laser Platinum BKR6EQUP",
+      "category": "Pengapian",
+      "brand": "NGK",
+      "unit": "pcs",
+      "qty": 24,
+      "cost_price": 115000,
+      "last_selling_price": 150000,
+      "selling_price": 160000,
+      "location": "Kontainer No. 08",
+      "description": "Busi 4-elektroda Laser Platinum spesifikasi OEM BMW untuk pembakaran optimal dan usia pakai panjang.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E46",
+          "model": "318i",
+          "engine_codes": ["N42B20"],
+          "year_from": 2001,
+          "year_to": 2004,
+          "notes": "Mesin N42 (butuh 4 pcs)"
+        },
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": null,
+          "year_to": null,
+          "notes": "Semua tahun produksi E46 320i (butuh 6 pcs)"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2000,
+          "year_to": 2005,
+          "notes": "Mesin M54 6-silinder (butuh 6 pcs)"
+        },
+        {
+          "generation": "E39",
+          "model": "520i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": 1998,
+          "year_to": 2003,
+          "notes": "Mesin M52TU/M54 (butuh 6 pcs)"
+        },
+        {
+          "generation": "E39",
+          "model": "528i",
+          "engine_codes": ["M52TUB28"],
+          "year_from": 1998,
+          "year_to": 2000,
+          "notes": "Mesin M52TU (butuh 6 pcs)"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-032",
+      "product_name": "Ignition Coil BMW Bosch 0221504470",
+      "category": "Pengapian",
+      "brand": "Bosch",
+      "unit": "pcs",
+      "qty": 12,
+      "cost_price": 310000,
+      "last_selling_price": 410000,
+      "selling_price": 430000,
+      "location": "Kontainer No. 08",
+      "description": "Koil pengapian model pencil coil OEM Bosch untuk mengatasi mesin pincang dan misfire.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E46",
+          "model": "318i",
+          "engine_codes": ["N42B20", "N46B20"],
+          "year_from": 2001,
+          "year_to": 2005,
+          "notes": "Pencil coil mesin 4-silinder N42/N46"
+        },
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M54B22"],
+          "year_from": 2002,
+          "year_to": 2005,
+          "notes": "Khusus E46 facelift pencil coil (produksi 09/2002 ke atas)"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2002,
+          "year_to": 2005,
+          "notes": "Khusus E46 facelift pencil coil (produksi 09/2002 ke atas)"
+        },
+        {
+          "generation": "E90",
+          "model": "320i",
+          "engine_codes": ["N46B20"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Semua tahun produksi E90 320i"
+        },
+        {
+          "generation": "E90",
+          "model": "325i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2005,
+          "year_to": 2011,
+          "notes": "Semua tahun produksi E90 325i"
+        },
+        {
+          "generation": "E60",
+          "model": "520i",
+          "engine_codes": ["N46B20"],
+          "year_from": 2007,
+          "year_to": 2010,
+          "notes": "E60 LCI 4-silinder mesin N46"
+        },
+        {
+          "generation": "E60",
+          "model": "523i",
+          "engine_codes": ["N52B25"],
+          "year_from": 2005,
+          "year_to": 2010,
+          "notes": "E60 mesin 6-silinder N52"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-033",
+      "product_name": "Thermostat & Housing Set BMW Wahler 4326.97D",
+      "category": "Sistem Pendingin",
+      "brand": "Wahler",
+      "unit": "set",
+      "qty": 5,
+      "cost_price": 540000,
+      "last_selling_price": 690000,
+      "selling_price": 720000,
+      "location": "Kontainer No. 07",
+      "description": "Thermostat map-controlled 97 derajat Celcius lengkap dengan rumah thermostat dan sensor.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": null,
+          "year_to": null,
+          "notes": "Semua tahun produksi E46 320i"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2000,
+          "year_to": 2005,
+          "notes": "Semua varian E46 325i"
+        },
+        {
+          "generation": "E39",
+          "model": "520i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": 1998,
+          "year_to": 2003,
+          "notes": "Khusus mesin M52TU dan M54"
+        },
+        {
+          "generation": "E39",
+          "model": "528i",
+          "engine_codes": ["M52TUB28"],
+          "year_from": 1998,
+          "year_to": 2000,
+          "notes": "Khusus mesin M52TU"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-034",
+      "product_name": "Filter Udara BMW Mahle LX 1020/1",
+      "category": "Filter & Asupan Udara",
+      "brand": "Mahle",
+      "unit": "pcs",
+      "qty": 9,
+      "cost_price": 215000,
+      "last_selling_price": 280000,
+      "selling_price": 295000,
+      "location": "Kontainer No. 19",
+      "description": "Saringan udara mesin turbo BMW N20 untuk menjaga suplai udara bersih dan efisiensi bahan bakar.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "F30",
+          "model": "320i",
+          "engine_codes": ["N20B20"],
+          "year_from": 2012,
+          "year_to": 2015,
+          "notes": "Mesin 4-silinder turbo N20"
+        },
+        {
+          "generation": "F30",
+          "model": "328i",
+          "engine_codes": ["N20B20"],
+          "year_from": 2012,
+          "year_to": 2015,
+          "notes": "Mesin 4-silinder turbo N20"
+        },
+        {
+          "generation": "F10",
+          "model": "520i",
+          "engine_codes": ["N20B20"],
+          "year_from": 2011,
+          "year_to": 2016,
+          "notes": "Mesin 4-silinder turbo N20"
+        },
+        {
+          "generation": "F10",
+          "model": "528i",
+          "engine_codes": ["N20B20"],
+          "year_from": 2011,
+          "year_to": 2016,
+          "notes": "Mesin 4-silinder turbo N20"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-035",
+      "product_name": "Fan Belt / V-Ribbed Belt Contitech 6PK1538",
+      "category": "Mesin & Belt",
+      "brand": "Continental",
+      "unit": "pcs",
+      "qty": 10,
+      "cost_price": 175000,
+      "last_selling_price": 235000,
+      "selling_price": 245000,
+      "location": "Kontainer No. 15",
+      "description": "Belt penggerak utama alternator, water pump, dan power steering tipe 6-alur untuk mesin M52TU/M54.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "E46",
+          "model": "320i",
+          "engine_codes": ["M52TUB20", "M54B22"],
+          "year_from": null,
+          "year_to": null,
+          "notes": "Belt utama alternator & water pump"
+        },
+        {
+          "generation": "E46",
+          "model": "325i",
+          "engine_codes": ["M54B25"],
+          "year_from": 2000,
+          "year_to": 2005,
+          "notes": "Belt utama alternator & water pump"
+        },
+        {
+          "generation": "E39",
+          "model": "520i",
+          "engine_codes": ["M54B22"],
+          "year_from": 2000,
+          "year_to": 2003,
+          "notes": "Belt utama mesin M54"
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-036",
+      "product_name": "Air Radiator Coolant BMW Genuine Antifreeze Blue 1.5L",
+      "category": "Sistem Pendingin",
+      "brand": "BMW Genuine",
+      "unit": "botol",
+      "qty": 16,
+      "cost_price": 165000,
+      "last_selling_price": 215000,
+      "selling_price": 225000,
+      "location": "Kontainer No. 07",
+      "description": "Konsentrat cairan pendingin radiator resmi BMW bebas nitrit & fosfat (campur 1:1 dengan air suling).",
+      "is_universal": true,
+      "fitment": []
+    },
+    {
+      "product_code": "PRD-037",
+      "product_name": "Brake & Parts Cleaner Wurth 500ml",
+      "category": "Perawatan & Kimia",
+      "brand": "Wurth",
+      "unit": "kaleng",
+      "qty": 20,
+      "cost_price": 55000,
+      "last_selling_price": 78000,
+      "selling_price": 82000,
+      "location": "Kontainer No. 07",
+      "description": "Cairan semprot pembersih cakram rem, kaliper, dan komponen mesin dari minyak dan debu kampas.",
+      "is_universal": true,
+      "fitment": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[project]
+name = "baw-chatbot-helper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "rvn9", email = "andreasagustinus11@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "litellm>=1.113.4",
+    "numpy>=2.5.5",
+    "openai>=3.68.0",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+baw-chatbot-helper = "baw_chatbot_helper:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
