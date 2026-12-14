@@ -975,6 +975,286 @@
       "description": "Cairan semprot pembersih cakram rem, kaliper, dan komponen mesin dari minyak dan debu kampas.",
       "is_universal": true,
       "fitment": []
+    },
+    {
+      "product_code": "PRD-101",
+      "product_name": "Oil Filter Mercedes-Benz 10W-40 1L",
+      "category": "Filter & Asupan Udara",
+      "brand": "Mercedes-Benz",
+      "unit": "pcs",
+      "qty": 20,
+      "cost_price": 120000,
+      "last_selling_price": 160000,
+      "selling_price": 180000,
+      "location": "Kontainer No. 05",
+      "description": "Oil filter designed for Mercedes-Benz C-Class engines, ensuring optimal filtration and engine protection.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C300",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C300 models with M264 engine."
+        },
+        {
+          "generation": "C-Class",
+          "model": "C200",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C200 models with M264 engine."
+        },
+        {
+          "generation": "C-Class",
+          "model": "C250",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C250 models with M264 engine."
+        },
+        {
+          "generation": "C-Class",
+          "model": "C430",
+          "engine_codes": ["M276"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C430 (AMG C43) models with M276 V6 engine."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-102",
+      "product_name": "Brake Pad Set C300 2018-2020",
+      "category": "Sistem Pengereman",
+      "brand": "Bosch",
+      "unit": "set",
+      "qty": 15,
+      "cost_price": 220000,
+      "last_selling_price": 280000,
+      "selling_price": 300000,
+      "location": "Kontainer No. 06",
+      "description": "Front brake pad set compatible with Mercedes-Benz C300 models (2018–2020).",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C300",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Front disc brake pads for 2018–2020 C300."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-103",
+      "product_name": "Spark Plug Mercedes-Benz",
+      "category": "Pengapian",
+      "brand": "Bosch",
+      "unit": "pcs",
+      "qty": 120,
+      "cost_price": 5000,
+      "last_selling_price": 7000,
+      "selling_price": 7500,
+      "location": "Kontainer No. 07",
+      "description": "Standard spark plug for Mercedes-Benz C-Class engines.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C300",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Compatible with 2018–2020 C300."
+        },
+        {
+          "generation": "C-Class",
+          "model": "C200",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C200 models with M264 engine."
+        },
+        {
+          "generation": "C-Class",
+          "model": "C250",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C250 models with M264 engine."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-104",
+      "product_name": "Front Brake Pad Set C200 2018-2020",
+      "category": "Sistem Pengereman",
+      "brand": "Bosch",
+      "unit": "set",
+      "qty": 18,
+      "cost_price": 240000,
+      "last_selling_price": 300000,
+      "selling_price": 320000,
+      "location": "Kontainer No. 06",
+      "description": "Front brake pad set compatible with Mercedes-Benz C200 models (2018–2020).",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C200",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Front disc brake pads for 2018–2020 C200."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-105",
+      "product_name": "Front Brake Pad Set C220d 2018-2020",
+      "category": "Sistem Pengereman",
+      "brand": "Bosch",
+      "unit": "set",
+      "qty": 16,
+      "cost_price": 260000,
+      "last_selling_price": 320000,
+      "selling_price": 340000,
+      "location": "Kontainer No. 06",
+      "description": "Front brake pad set compatible with Mercedes-Benz C220d diesel models (2018–2020).",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C220d",
+          "engine_codes": ["OM654"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Front disc brake pads for 2018–2020 C220d diesel."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-106",
+      "product_name": "Front Brake Pad Set C250 2018-2020",
+      "category": "Sistem Pengereman",
+      "brand": "Bosch",
+      "unit": "set",
+      "qty": 20,
+      "cost_price": 240000,
+      "last_selling_price": 300000,
+      "selling_price": 320000,
+      "location": "Kontainer No. 06",
+      "description": "Front brake pad set compatible with Mercedes-Benz C250 models (2018–2020).",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C250",
+          "engine_codes": ["M264"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Front disc brake pads for 2018–2020 C250."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-107",
+      "product_name": "Front Brake Pad Set C430 2018-2020",
+      "category": "Sistem Pengereman",
+      "brand": "Bosch",
+      "unit": "set",
+      "qty": 12,
+      "cost_price": 320000,
+      "last_selling_price": 420000,
+      "selling_price": 450000,
+      "location": "Kontainer No. 06",
+      "description": "Front brake pad set compatible with Mercedes-AMG C430 / C43 models (2018–2020).",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C430",
+          "engine_codes": ["M276"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Front disc brake pads for 2018–2020 C430 (AMG C43)."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-108",
+      "product_name": "Oil Filter Mercedes-Benz Diesel 2.0 1L",
+      "category": "Filter & Asupan Udara",
+      "brand": "Mercedes-Benz",
+      "unit": "pcs",
+      "qty": 24,
+      "cost_price": 130000,
+      "last_selling_price": 170000,
+      "selling_price": 190000,
+      "location": "Kontainer No. 05",
+      "description": "Oil filter designed for Mercedes-Benz OM654 diesel engines, ensuring optimal filtration and engine protection.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C220d",
+          "engine_codes": ["OM654"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C220d models with OM654 diesel engine."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-109",
+      "product_name": "Glow Plug Mercedes-Benz Diesel 4pcs",
+      "category": "Pengapian",
+      "brand": "Bosch",
+      "unit": "pcs",
+      "qty": 200,
+      "cost_price": 8000,
+      "last_selling_price": 12000,
+      "selling_price": 14000,
+      "location": "Kontainer No. 07",
+      "description": "Glow plug set for Mercedes-Benz OM654 diesel engines to support cold-start ignition.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C220d",
+          "engine_codes": ["OM654"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C220d models with OM654 diesel engine."
+        }
+      ]
+    },
+    {
+      "product_code": "PRD-110",
+      "product_name": "Spark Plug Set Mercedes-Benz V6 6pcs",
+      "category": "Pengapian",
+      "brand": "Bosch",
+      "unit": "set",
+      "qty": 60,
+      "cost_price": 35000,
+      "last_selling_price": 55000,
+      "selling_price": 65000,
+      "location": "Kontainer No. 07",
+      "description": "Spark plug set (6 pieces) for Mercedes-Benz M276 V6 engines.",
+      "is_universal": false,
+      "fitment": [
+        {
+          "generation": "C-Class",
+          "model": "C430",
+          "engine_codes": ["M276"],
+          "year_from": 2018,
+          "year_to": 2020,
+          "notes": "Suitable for 2018–2020 C430 (AMG C43) models with M276 V6 engine."
+        }
+      ]
     }
   ]
 }
